@@ -1,0 +1,9 @@
+Package: com.zaka.aim
+Name: ZakaAim
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: ZakaAim - runtime il2cpp aim assist (TrollFools / dylib)
+Maintainer: Zaka
+Author: Zaka
+Section: Tweaks
+Depends: firmware (>= 15.0)
